@@ -33,7 +33,7 @@ Le prototype est organisé autour de trois éléments :
 
 ## Illustration du prototype
 
-<img width="1883" height="2048" alt="image" src="https://github.com/user-attachments/assets/0ac0bbb3-73e4-4330-976d-0b82ebeb5adc" />
+<img width="500" height="600" alt="image" src="https://github.com/user-attachments/assets/0ac0bbb3-73e4-4330-976d-0b82ebeb5adc" />
 
 
 
