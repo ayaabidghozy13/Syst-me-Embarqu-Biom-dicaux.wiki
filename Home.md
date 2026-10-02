@@ -33,9 +33,10 @@ Le prototype est organisé autour de trois éléments :
 
 ## Illustration du prototype
 
-**[À INSÉRER : photo principale du montage complet]**
+<img width="1883" height="2048" alt="image" src="https://github.com/user-attachments/assets/0ac0bbb3-73e4-4330-976d-0b82ebeb5adc" />
 
-La photo d'introduction devra idéalement montrer simultanément l'Arduino, le lecteur RFID, le module ECG, le bouton et les éléments d'alerte. Elle doit permettre de comprendre le prototype sans lire le texte.
+
+
 
 ## Navigation
 
