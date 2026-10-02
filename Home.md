@@ -4,11 +4,11 @@
 
 **CardioTrack** est un moniteur cardiaque connecté basé sur un **Arduino UNO R4 WiFi**. Le patient s'identifie avec un **badge RFID**, lance la mesure avec un **bouton**, et son **ECG** s'affiche en direct sur un tableau de bord **Node-RED**, avec une estimation du rythme cardiaque (BPM). Si le BPM dépasse un seuil réglable, une **lampe** et un **buzzer** se déclenchent.
 
-> ⚠️ Projet pédagogique : ce prototype n'est **pas** un dispositif médical.
+
 
 ---
 
-## 📚 Pages du wiki
+## Pages du wiki
 
 | Page | Contenu |
 |---|---|
@@ -19,7 +19,7 @@
 
 ---
 
-## ⚡ En un coup d'œil
+##  En un coup d'œil
 
 | | |
 |---|---|
@@ -30,9 +30,9 @@
 | **Interface** | Node-RED + FlowFuse Dashboard 2.0 |
 | **Fonctions** | Identification patient, ECG temps réel, BPM estimé, alarme réglable, commandes à distance |
 
-## 👥 Équipe
+##  Équipe
 
-- *Nom Prénom* — ISIS
-- *Nom Prénom* — ISIS
+- ABID GHOZZI EYA
+- HAMAD WIEM
 
 *Projet réalisé dans le cadre du module IoT — rendu le 11/10/2026.*
