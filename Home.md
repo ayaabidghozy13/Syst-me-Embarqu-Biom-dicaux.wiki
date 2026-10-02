@@ -8,7 +8,7 @@ Le système estime également la fréquence cardiaque en BPM à partir du signal
 
 ### Fonctionnement en un coup d'œil
 
-**Badge RFID → Bouton Start → Acquisition ECG → Calcul BPM → Surveillance du seuil → Alarme éventuelle **
+Badge RFID → Bouton Start → Acquisition ECG → Calcul BPM → Surveillance du seuil → Alarme éventuelle 
 
 Le prototype est organisé autour de trois éléments :
 
