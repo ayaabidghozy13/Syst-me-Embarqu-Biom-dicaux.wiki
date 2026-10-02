@@ -1,4 +1,4 @@
-# 💙 CardioTrack — Moniteur ECG connecté avec identification RFID
+# CardioTrack — Moniteur ECG connecté avec identification RFID
 
 ![Prototype CardioTrack](images/01-photo-prototype.jpg)
 
