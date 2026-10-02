@@ -36,4 +36,4 @@
 - ABID GHOZZI EYA
 - HAMAD WIEM
 
-*Projet réalisé dans le cadre du module IoT — rendu le 11/10/2026.*
+
