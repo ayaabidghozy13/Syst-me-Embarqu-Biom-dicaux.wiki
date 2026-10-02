@@ -1,51 +1,38 @@
-# CardioTrack — ECG Health Monitor
+# 💙 CardioTrack — Moniteur ECG connecté avec identification RFID
 
-## Suivi ECG connecté avec identification RFID
+![Prototype CardioTrack](images/01-photo-prototype.jpg)
 
-**CardioTrack** est un prototype de suivi ECG connecté basé sur une **Arduino UNO R4 WiFi**. Le système permet d'identifier un patient à l'aide d'un badge RFID, de démarrer une acquisition ECG à l'aide d'un bouton et de transmettre les mesures en temps réel à une interface **Node-RED** via **MQTT**.
+**CardioTrack** est un moniteur cardiaque connecté basé sur un **Arduino UNO R4 WiFi**. Le patient s'identifie avec un **badge RFID**, lance la mesure avec un **bouton**, et son **ECG** s'affiche en direct sur un tableau de bord **Node-RED**, avec une estimation du rythme cardiaque (BPM). Si le BPM dépasse un seuil réglable, une **lampe** et un **buzzer** se déclenchent.
 
-Le système estime également la fréquence cardiaque en BPM à partir du signal ECG et peut déclencher une alerte visuelle et sonore lorsque le seuil configuré est atteint.
+> ⚠️ Projet pédagogique : ce prototype n'est **pas** un dispositif médical.
 
-### Fonctionnement en un coup d'œil
+---
 
-Badge RFID → Bouton Start → Acquisition ECG → Calcul BPM → Surveillance du seuil → Alarme éventuelle 
+## 📚 Pages du wiki
 
-Le prototype est organisé autour de trois éléments :
+| Page | Contenu |
+|---|---|
+| [Tutoriel complet du projet](Moniteur-ECG-RFID-MQTT) | Aperçu, prérequis, composants, câblage, flow Node-RED, explication du code, démonstration |
+| [Code source](Code-source) | Firmware Arduino (PlatformIO), flow Node-RED, organisation du dépôt |
+| [Home Trainer, ouverture et critique](Home-Trainer-Ouverture-Critique) | Intégration dans le projet Home Trainer, améliorations futures, limites du système |
+| [Références](References) | Datasheets, tutoriels et documentation utilisés |
 
-* **Arduino UNO R4 WiFi** : acquisition des données et contrôle du matériel ;
-* **MQTT** : transport des données entre la carte et le système de supervision ;
-* **Node-RED Dashboard** : visualisation, traitement et commande du système.
+---
 
-### Fonctions principales
+## ⚡ En un coup d'œil
 
-* identification du patient par badge RFID ;
-* acquisition ECG à **50 Hz** ;
-* détection de l'état des électrodes ;
-* estimation du BPM ;
-* affichage de l'ECG en temps réel ;
-* affichage de l'état de connexion de l'Arduino ;
-* déclenchement d'une alarme par lampe et buzzer ;
-* réglage du seuil d'alerte BPM depuis Node-RED ;
-* commande manuelle de la lampe et du buzzer ;
-* gestion des états de session.
+| | |
+|---|---|
+| **Microcontrôleur** | Arduino UNO R4 WiFi |
+| **Capteurs** | Module ECG AD8232, lecteur RFID MFRC522 (RC522), bouton poussoir |
+| **Actionneurs** | Lampe (LED), buzzer passif |
+| **Communication** | Wi-Fi + MQTT (broker public `broker.emqx.io`) |
+| **Interface** | Node-RED + FlowFuse Dashboard 2.0 |
+| **Fonctions** | Identification patient, ECG temps réel, BPM estimé, alarme réglable, commandes à distance |
 
-> **Attention :** l'estimation BPM implémentée dans ce prototype est destinée à la démonstration technique et n'est pas un algorithme médical.
+## 👥 Équipe
 
-## Illustration du prototype
+- *Nom Prénom* — ISIS
+- *Nom Prénom* — ISIS
 
-<img width="500" height="600" alt="image" src="https://github.com/user-attachments/assets/0ac0bbb3-73e4-4330-976d-0b82ebeb5adc" />
-
-
-
-
-## Navigation
-
-* [[Project Overview](https://chatgpt.com/c/01---Project-Overview)](01---Project-Overview)
-* [[Prerequisites](https://chatgpt.com/c/02---Prerequisites)](02---Prerequisites)
-* [[Parts Required](https://chatgpt.com/c/03---Parts-Required)](03---Parts-Required)
-* [[Hardware & Wiring](https://chatgpt.com/c/04---Hardware-and-Wiring)](04---Hardware-and-Wiring)
-* [[Software & MQTT](https://chatgpt.com/c/05---Software-and-MQTT)](05---Software-and-MQTT)
-* [[Node-RED Dashboard](https://chatgpt.com/c/06---Node-RED-Dashboard)](06---Node-RED-Dashboard)
-* [[Arduino Code](https://chatgpt.com/c/07---Arduino-Code)](07---Arduino-Code)
-* [[Home Trainer & Future Work](https://chatgpt.com/c/08---Home-Trainer-Future-Work-and-Critical-Review)](08---Home-Trainer-Future-Work-and-Critical-Review)
-* [[References](https://chatgpt.com/c/References)](References)
+*Projet réalisé dans le cadre du module IoT — rendu le 11/10/2026.*
