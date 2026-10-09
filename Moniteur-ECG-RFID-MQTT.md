@@ -32,7 +32,7 @@ Dans ce projet, vous allez construire un **moniteur ECG connecté** : un patient
 
 Avant de commencer, voici comment le système fonctionne dans son ensemble.
 
-![Diagramme général du projet](images/02-diagramme-general.png)
+
 
 ```mermaid
 flowchart LR
@@ -126,7 +126,8 @@ lib_deps =
 
 ## 3. Composants nécessaires
 
-![Composants du projet](images/03-composants.jpg)
+<img width="1152" height="1088" alt="jj" src="https://github.com/user-attachments/assets/862616c7-bda6-40b0-869c-9e91eed30f2e" />
+
 
 ### Modules et circuits
 
