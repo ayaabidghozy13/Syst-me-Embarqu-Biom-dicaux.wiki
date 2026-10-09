@@ -360,8 +360,9 @@ L'alarme ne publie une commande **que lorsque son état change** (inactive → a
 ---
 
 ## 8. Le tableau de bord
+<p align="center"><img width="1917" height="1639" alt="07-dashboard-simulation" src="https://github.com/user-attachments/assets/48bf4c8c-9645-44fc-a686-1991fe6bbae4" /></p>
 
-![Tableau de bord CardioTrack](images/07-dashboard.png)
+
 
 Le dashboard est accessible sur `http://<adresse-node-red>:1880/dashboard/live`. Il contient :
 
