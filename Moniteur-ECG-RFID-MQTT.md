@@ -126,7 +126,7 @@ lib_deps =
 
 ## 3. Composants nécessaires
 
-<img width="1152" height="1088" alt="jj" src="https://github.com/user-attachments/assets/862616c7-bda6-40b0-869c-9e91eed30f2e" />
+<img width="400" height="400" alt="jj" src="https://github.com/user-attachments/assets/862616c7-bda6-40b0-869c-9e91eed30f2e" />
 
 
 ### Modules et circuits
