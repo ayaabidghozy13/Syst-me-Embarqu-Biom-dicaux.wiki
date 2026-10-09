@@ -90,7 +90,7 @@ stateDiagram-v2
 Avant de suivre ce projet, assurez-vous d'avoir les éléments suivants. Les liens mènent vers les tutoriels d'installation et de prise en main.
 
 **Environnement de développement**
-- [PlatformIO](https://docs.platformio.org/en/latest/integration/ide/vscode.html) (extension VS Code), configuré pour l'Arduino UNO R4 WiFi.
+- [Arduino IDE 2](https://docs.arduino.cc/software/ide/), avec le paquet de cartes **Arduino UNO R4 Boards**.
 - Documentation de la carte : [Arduino UNO R4 WiFi](https://docs.arduino.cc/hardware/uno-r4-wifi/).
 
 **Node-RED et dashboard**
@@ -105,22 +105,14 @@ Avant de suivre ce projet, assurez-vous d'avoir les éléments suivants. Les lie
 - [AD8232 Heart Rate Monitor Hookup Guide (SparkFun)](https://learn.sparkfun.com/tutorials/ad8232-heart-rate-monitor-hookup-guide)
 - [MFRC522 RFID Reader with Arduino (Random Nerd Tutorials)](https://randomnerdtutorials.com/security-access-using-mfrc522-rfid-reader-with-arduino/)
 
-### Librairies (PlatformIO)
+### Librairies
 
-Ajoutez simplement ces dépendances dans `platformio.ini` :
+| Librairie | Auteur | Équivalent PlatformIO (`lib_deps`) |
+|---|---|---|
+| **MFRC522** | GithubCommunity (miguelbalboa) | `miguelbalboa/MFRC522` |
+| **PubSubClient** | Nick O'Leary | `knolleary/PubSubClient` |
 
-```ini
-[env:uno_r4_wifi]
-platform = renesas-ra
-board = uno_r4_wifi
-framework = arduino
-monitor_speed = 9600
-lib_deps =
-    miguelbalboa/MFRC522@^1.4.11
-    knolleary/PubSubClient@^2.8
-```
-
-`WiFiS3` et `SPI` sont fournies avec le cœur Arduino de la carte UNO R4.
+`WiFiS3` et `SPI` sont fournies avec le paquet de cartes Arduino UNO R4.
 
 ---
 
@@ -233,7 +225,7 @@ Le message de commande contient **toujours l'état complet** des deux actionneur
 
 ## 6. Le firmware Arduino
 
-Le code complet se trouve sur la page [Code source](Code-source) (`firmware/src/main.cpp`). Seules les parties essentielles sont expliquées ici.
+Le code complet se trouve sur la page [Code source](Code-source) (`firmware/cardiotrack/cardiotrack.ino`). Seules les parties essentielles sont expliquées ici.
 
 ### Configuration Wi-Fi et MQTT
 
@@ -417,4 +409,4 @@ Ce projet montre comment combiner **identification**, **acquisition temps réel*
 - le **heartbeat** et le **Last Will** MQTT rendent l'état de connexion fiable ;
 - le traitement lourd (BPM, alarme) est fait côté **Node-RED**, ce qui garde le firmware léger.
 
-Pour aller plus loin, consultez la page [Home Trainer, ouverture et critique](Home-Trainer-Ouverture-Critique).
+Pour aller plus loin, consultate la page [Home Trainer, ouverture et critique](Home-Trainer-Ouverture-Critique).
