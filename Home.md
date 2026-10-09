@@ -32,7 +32,7 @@
 
 ## 👥 Équipe
 
-- *Nom Prénom* — ISIS
-- *Nom Prénom* — ISIS
+- Eya Abid Ghozzi
+- Wiem Hamad
 
 *Projet réalisé dans le cadre du module IoT — rendu le 11/10/2026.*
