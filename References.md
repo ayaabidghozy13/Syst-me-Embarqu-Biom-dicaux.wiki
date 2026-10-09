@@ -12,10 +12,10 @@
 - [WiFiS3 — Arduino UNO R4 WiFi Network Examples](https://docs.arduino.cc/tutorials/uno-r4-wifi/wifi-examples/)
 
 ## Logiciels
+- [Arduino IDE 2 — documentation](https://docs.arduino.cc/software/ide/)
 - [Node-RED — documentation](https://nodered.org/docs/)
 - [FlowFuse Dashboard 2.0 — documentation](https://dashboard.flowfuse.com/)
 - [EMQX — Public MQTT Broker](https://www.emqx.com/en/mqtt/public-mqtt5-broker)
-- [PlatformIO — documentation](https://docs.platformio.org/)
 
 ## Tutoriels
 - [Random Nerd Tutorials — ESP32 MQTT Publish and Subscribe (modèle de structure de ce wiki)](https://randomnerdtutorials.com/esp32-mqtt-publish-subscribe-arduino-ide/)
@@ -26,5 +26,5 @@
 - J. Pan, W. J. Tompkins, *A Real-Time QRS Detection Algorithm*, IEEE Transactions on Biomedical Engineering, vol. BME-32, n°3, 1985.
 
 ## Outils de schémas
-- [Cirkit Designer](https://app.cirkitdesigner.com/project)
-- [Wokwi](https://wokwi.com/)
+- [Cirkit Designer — notre projet](https://app.cirkitdesigner.com/project/a811d282-9870-4226-afa9-fd8e530f53ca) (schéma de câblage et simulation)
+- [Mermaid](https://mermaid.js.org/) (diagrammes d'architecture et de la machine à états dans ce wiki)
