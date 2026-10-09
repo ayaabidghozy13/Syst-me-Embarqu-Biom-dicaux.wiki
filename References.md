@@ -27,4 +27,4 @@
 
 ## Outils de schémas
 - [Cirkit Designer — notre projet](https://app.cirkitdesigner.com/project/a811d282-9870-4226-afa9-fd8e530f53ca) (schéma de câblage et simulation)
-- [Mermaid](https://mermaid.js.org/) (diagrammes d'architecture et de la machine à états dans ce wiki)
+- [Mermaid](https://mermaid.js.org/) (diagrammes d'architecture )
