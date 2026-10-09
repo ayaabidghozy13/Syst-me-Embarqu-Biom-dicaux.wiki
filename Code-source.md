@@ -3,39 +3,36 @@
 Tout le code du projet se trouve dans le dépôt GitHub :
 
 ```
-cardiotrack/
-├── firmware/                 ← projet PlatformIO (Arduino UNO R4 WiFi)
-│   ├── platformio.ini
-│   └── src/
-│       └── main.cpp
+Syst-me-Embarqu-Biom-dicaux/
+├── firmware/
+│   └── cardiotrack/
+│       └── cardiotrack.ino   ← sketch Arduino IDE (Arduino UNO R4 WiFi)
 ├── node-red/
 │   └── flows.json            ← flow Node-RED + dashboard (à importer)
 └── README.md
 ```
 
 📁 **Liens directs :**
-- [`firmware/src/main.cpp`](https://github.com/ayaabidghozy13/Syst-me-Embarqu-Biom-dicaux/blob/main/firmware/src/main.cpp)
-- [`firmware/platformio.ini`](https://github.com/ayaabidghozy13/Syst-me-Embarqu-Biom-dicaux/blob/main/firmware/platformio.ini)
-- [`node-red/flows.json`](https://github.com/ayaabidghozy13/Syst-me-Embarqu-Biom-dicaux/blob/main/node-red/flows%282%29.json)
+- [`firmware/cardiotrack/cardiotrack.ino`](https://github.com/ayaabidghozy13/Syst-me-Embarqu-Biom-dicaux/blob/main/firmware/cardiotrack/cardiotrack.ino)
+- [`node-red/flows.json`](https://github.com/ayaabidghozy13/Syst-me-Embarqu-Biom-dicaux/blob/main/node-red/flows.json)
 
-## Configuration PlatformIO
+## Environnement
 
-```ini
-[env:uno_r4_wifi]
-platform = renesas-ra
-board = uno_r4_wifi
-framework = arduino
-monitor_speed = 9600
-lib_deps =
-    miguelbalboa/MFRC522@^1.4.11
-    knolleary/PubSubClient@^2.8
-```
+Le firmware a été développé avec l'**Arduino IDE 2** (carte : *Arduino UNO R4 WiFi*).
+
+| Librairie | Auteur | Équivalent PlatformIO (`lib_deps`) |
+|---|---|---|
+| **MFRC522** | GithubCommunity (miguelbalboa) | `miguelbalboa/MFRC522` |
+| **PubSubClient** | Nick O'Leary | `knolleary/PubSubClient` |
+
+`WiFiS3` et `SPI` sont fournies avec le paquet de cartes Arduino UNO R4.
 
 ## Avant de téléverser
 
-1. Remplacez `VOTRE_SSID` et `VOTRE_MOT_DE_PASSE` par les identifiants de votre réseau Wi-Fi.
-2. Si plusieurs groupes utilisent le broker public en même temps, changez le préfixe des topics (`health/...` → `cardiotrack-groupeX/...`) **dans le firmware et dans le flow Node-RED**.
-3. Importez `node-red/flows.json` dans Node-RED (Menu → Import), puis cliquez sur Deploy.
+1. Ouvrez `firmware/cardiotrack/cardiotrack.ino` dans l'Arduino IDE et sélectionnez la carte **Arduino UNO R4 WiFi**.
+2. Remplacez `VOTRE_SSID` et `VOTRE_MOT_DE_PASSE` par les identifiants de votre réseau Wi-Fi.
+3. Si plusieurs groupes utilisent le broker public en même temps, changez le préfixe des topics (`health/...` → `cardiotrack-groupeX/...`) **dans le firmware et dans le flow Node-RED**.
+4. Importez `node-red/flows.json` dans Node-RED (Menu → Import), puis cliquez sur Deploy.
 
 ## Organisation du firmware
 
@@ -63,10 +60,9 @@ lib_deps =
 
 ---
 
-## `firmware/src/main.cpp`
+## `firmware/cardiotrack/cardiotrack.ino`
 
 ```cpp
-#include <Arduino.h>
 #include <SPI.h>
 #include <MFRC522.h>
 #include <WiFiS3.h>
