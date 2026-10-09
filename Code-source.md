@@ -13,11 +13,10 @@ cardiotrack/
 └── README.md
 ```
 
-📁 **Liens directs** (à adapter avec l'URL de votre dépôt) :
-- [`firmware/src/main.cpp`](https://github.com/VOTRE-COMPTE/cardiotrack/firmware/src/main.cpp)
-- [`firmware/platformio.ini`](https://github.com/VOTRE-COMPTE/cardiotrack/blob/main/firmware/platformio.ini)
-- [`node-red/flows.json`](https://github.com/VOTRE-COMPTE/cardiotrack/blob/main/node-red/flows.json)
-
+📁 **Liens directs :**
+- [`firmware/src/main.cpp`](https://github.com/ayaabidghozy13/Syst-me-Embarqu-Biom-dicaux/blob/main/firmware/src/main.cpp)
+- [`firmware/platformio.ini`](https://github.com/ayaabidghozy13/Syst-me-Embarqu-Biom-dicaux/blob/main/firmware/platformio.ini)
+- [`node-red/flows.json`](https://github.com/ayaabidghozy13/Syst-me-Embarqu-Biom-dicaux/blob/main/node-red/flows.json)
 ---
 
 ## Configuration PlatformIO
