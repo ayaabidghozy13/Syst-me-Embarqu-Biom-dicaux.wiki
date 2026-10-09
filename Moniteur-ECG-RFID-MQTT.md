@@ -163,7 +163,8 @@ La conception du circuit électrique a été réalisée avec **deux outils diff�
 - **Un schéma statique illustré** (à gauche) : une vue claire et simplifiée du câblage, où chaque module est numéroté (alimentation, lampe, bouton, lecteur RFID, capteur ECG, haut-parleur). Il permet de comprendre le montage en un coup d'œil.
 - **[Cirkit Designer](https://app.cirkitdesigner.com/project/a811d282-9870-4226-afa9-fd8e530f53ca)** (à droite) : le circuit complet avec les vrais composants (Arduino UNO R4 WiFi, AD8232, RC522, bouton, LED, buzzer). Contrairement au schéma statique, Cirkit Designer permet aussi de **simuler le circuit** directement dans le navigateur.
 
-![Schéma électrique — schéma statique et Cirkit Designer](images/04-schema-electrique.png)
+<img width="600" height="600" alt="Copie de Challenges Finding ways to keep the team motivated Not enough time for new hobbies Creative blocks (2)" src="https://github.com/user-attachments/assets/610d874f-dbfe-4aa4-869b-8884ec4cded7" />
+
 
 *À gauche : schéma statique illustré. À droite : circuit réalisé avec Cirkit Designer.*
 
