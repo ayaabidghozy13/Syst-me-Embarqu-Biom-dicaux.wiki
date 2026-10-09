@@ -1,8 +1,9 @@
 # Moniteur ECG connecté avec RFID et MQTT (Arduino UNO R4 WiFi + Node-RED)
 
 Dans ce projet, vous allez construire un **moniteur ECG connecté** : un patient s'identifie avec un badge RFID, appuie sur un bouton pour démarrer la mesure, et son électrocardiogramme s'affiche en temps réel sur un tableau de bord Node-RED. Le système estime le rythme cardiaque (BPM) et déclenche une lampe et un buzzer si le BPM dépasse un seuil réglable depuis le dashboard.
+<img width="1449" height="1458" alt="1" src="https://github.com/user-attachments/assets/ce7c7d74-714c-4951-9aff-3a5482c1e2eb" />
 
-![Prototype CardioTrack](images/01-photo-prototype.jpg)
+
 
 *Le prototype complet : Arduino UNO R4 WiFi, module ECG AD8232 avec électrodes, lecteur RFID RC522, bouton, lampe et buzzer.*
 
