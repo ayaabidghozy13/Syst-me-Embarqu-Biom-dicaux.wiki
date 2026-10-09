@@ -69,7 +69,7 @@ Le scénario visé est une **séance guidée par la fréquence cardiaque** : Nod
 
 ### Difficultés rencontrées
 
-- **Prise en main rapide de Node-RED.** Les cours ayant été accélérés, nous avons dû nous adapter très rapidement à Node-RED et au Dashboard 2.0. Il a fallu apprendre en peu de temps les nœuds *function* en JavaScript, le contexte `flow`, et le nœud *ui-template* (Vue.js) pour le bandeau et la carte patient.
+- **Prise en main rapide de Node-RED.** Les cours ayant été accélérés, nous avons dû nous adapter très rapidement à Node-RED et au Dashboard 2.0. Il a fallu apprendre en peu de temps les nœuds *function* , le contexte `flow`, et le nœud *ui-template*  pour le bandeau et la carte patient.
 - **Mise en page du dashboard.** L'ordre et la largeur des groupes ne se mettaient pas toujours à jour après un import. Nous avons dû les régler à la main dans l'onglet Dashboard 2.0.
 - **Synchronisation Arduino / Node-RED.** La carte patient restait sur « Aucun patient » alors que le badge était bien détecté. Nous avons résolu le problème en la resynchronisant avec le **heartbeat** envoyé par l'Arduino toutes les 2 s.
 - **Logique du bouton.** Dans la première version, l'ECG était envoyé en continu dès le démarrage. Nous avons dû repenser le programme en **machine à états** (badge → bouton → acquisition) pour que la mesure ne démarre qu'après identification.
