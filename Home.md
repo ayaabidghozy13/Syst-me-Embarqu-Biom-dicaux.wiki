@@ -1,6 +1,7 @@
 #  CardioTrack — Moniteur ECG connecté avec identification RFID
 
-![Prototype CardioTrack](images/01-photo-prototype.jpg)
+<img width="548" height="450" alt="Copie de Challenges Finding ways to keep the team motivated Not enough time for new hobbies Creative blocks (1)" src="https://github.com/user-attachments/assets/6faa6b9c-e913-48cc-9aad-b766032f4491" />
+
 
 **CardioTrack** est un moniteur cardiaque connecté basé sur un **Arduino UNO R4 WiFi**. Le patient s'identifie avec un **badge RFID**, lance la mesure avec un **bouton**, et son **ECG** s'affiche en direct sur un tableau de bord **Node-RED**, avec une estimation du rythme cardiaque (BPM). Si le BPM dépasse un seuil réglable, une **lampe** et un **buzzer** se déclenchent.
 
