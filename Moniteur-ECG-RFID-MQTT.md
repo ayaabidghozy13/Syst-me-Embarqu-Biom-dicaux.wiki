@@ -158,10 +158,18 @@ lib_deps =
 
 ## 4. Schéma électrique
 
-![Schéma électrique simplifié](images/04-schema-electrique.png)
+La conception du circuit électrique a été réalisée avec **deux outils différents** :
 
-*Schéma réalisé avec [Cirkit Designer](https://app.cirkitdesigner.com/project).*
+- **Un schéma statique illustré** (à gauche) : une vue claire et simplifiée du câblage, où chaque module est numéroté (alimentation, lampe, bouton, lecteur RFID, capteur ECG, haut-parleur). Il permet de comprendre le montage en un coup d'œil.
+- **[Cirkit Designer](https://app.cirkitdesigner.com/project/a811d282-9870-4226-afa9-fd8e530f53ca)** (à droite) : le circuit complet avec les vrais composants (Arduino UNO R4 WiFi, AD8232, RC522, bouton, LED, buzzer). Contrairement au schéma statique, Cirkit Designer permet aussi de **simuler le circuit** directement dans le navigateur.
 
+![Schéma électrique — schéma statique et Cirkit Designer](images/04-schema-electrique.png)
+
+*À gauche : schéma statique illustré. À droite : circuit réalisé avec Cirkit Designer.*
+
+🔗 **Ouvrir le projet Cirkit Designer :** [app.cirkitdesigner.com/project/a811d282-9870-4226-afa9-fd8e530f53ca](https://app.cirkitdesigner.com/project/a811d282-9870-4226-afa9-fd8e530f53ca)
+
+> 💡 Les deux schémas utilisent exactement le même brochage, détaillé dans le tableau ci-dessous.
 ### Tableau de câblage
 
 **Lecteur RFID RC522 (bus SPI)**
