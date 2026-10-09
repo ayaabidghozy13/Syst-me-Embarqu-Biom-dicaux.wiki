@@ -16,8 +16,7 @@ cardiotrack/
 📁 **Liens directs :**
 - [`firmware/src/main.cpp`](https://github.com/ayaabidghozy13/Syst-me-Embarqu-Biom-dicaux/blob/main/firmware/src/main.cpp)
 - [`firmware/platformio.ini`](https://github.com/ayaabidghozy13/Syst-me-Embarqu-Biom-dicaux/blob/main/firmware/platformio.ini)
-- [`node-red/flows.json`](https://github.com/ayaabidghozy13/Syst-me-Embarqu-Biom-dicaux/blob/main/node-red/flows.json)
----
+- [`node-red/flows.json`](https://github.com/ayaabidghozy13/Syst-me-Embarqu-Biom-dicaux/blob/main/node-red/flows%282%29.json)
 
 ## Configuration PlatformIO
 
