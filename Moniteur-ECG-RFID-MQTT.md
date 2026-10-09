@@ -208,8 +208,9 @@ La conception du circuit électrique a été réalisée avec **deux outils diff�
 > 💡 **Attention** : le RC522 et l'AD8232 s'alimentent en **3,3 V**, jamais en 5 V.
 
 ### Placement des électrodes
+<p align="center"><img width="400" height="400" alt="05-placement-electrodes" src="https://github.com/user-attachments/assets/32a73163-bcb6-4ef3-bf9e-118576f6da88" /></p>
 
-![Placement des électrodes](images/05-placement-electrodes.jpg)
+
 
 Le placement suit le guide SparkFun : électrode **rouge (RA)** sous la clavicule droite, électrode **jaune (LA)** sous la clavicule gauche, électrode **verte (RL)** en bas à droite de l'abdomen (référence). Les sorties **LO+ / LO−** passent à l'état haut quand une électrode est décollée : c'est ce qui permet d'afficher « Vérifier les électrodes » sur le dashboard.
 
