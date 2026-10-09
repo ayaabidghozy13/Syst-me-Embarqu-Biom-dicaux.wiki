@@ -318,8 +318,8 @@ La fonction `recevoirCommande()` découpe le message `lamp=1;buzzer=0;frequency=
 ---
 
 ## 7. Le flow Node-RED
+<img width="772" height="817" alt="06-flow-node-red" src="https://github.com/user-attachments/assets/127c7fb2-e1a0-44be-b6d8-5d956ea64686" />
 
-![Flow Node-RED complet](images/06-flow-node-red.png)
 
 Le flow (`node-red/flows.json`) s'importe via **Menu → Import**. Il est organisé en blocs :
 
