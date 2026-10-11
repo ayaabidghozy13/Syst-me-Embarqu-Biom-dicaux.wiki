@@ -376,33 +376,8 @@ Le dashboard est accessible sur `http://<adresse-node-red>:1880/dashboard/live`.
 
 ---
 
-## 9. Démonstration
 
-Téléversez le firmware, ouvrez le moniteur série (9600 bauds) et le dashboard, puis suivez ces étapes.
-
-**1. Démarrage.** L'Arduino se connecte au Wi-Fi puis au broker. Le dashboard affiche « Arduino connecté » et « En attente d'un badge ».
-
-![Moniteur série au démarrage](images/08-moniteur-serie.png)
-
-**2. Badge.** Passez un badge : un bip aigu retentit et la carte Patient affiche l'UID.
-
-![Patient identifié](images/09-patient-identifie.png)
-
-**3. Démarrage de la mesure.** Appuyez sur le bouton : l'ECG apparaît et le BPM est estimé après quelques battements.
-
-![Acquisition en cours](images/10-acquisition.png)
-
-**4. Alarme.** Baissez le seuil sous le BPM actuel : la lampe s'allume et le buzzer sonne.
-
-![Alarme déclenchée](images/11-alarme.jpg)
-
-**5. Arrêt.** Appuyez de nouveau sur le bouton : la mesure s'arrête, l'alarme est réinitialisée et le système attend le patient suivant.
-
-🎬 **Vidéo de démonstration** : [lien vers la vidéo](#)
-
----
-
-## 10. Conclusion
+## 9. Conclusion
 
 Ce projet montre comment combiner **identification**, **acquisition temps réel** et **supervision à distance** avec un seul microcontrôleur, un broker MQTT et Node-RED. Les points clés à retenir :
 
